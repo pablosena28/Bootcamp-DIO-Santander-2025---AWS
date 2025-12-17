@@ -1,0 +1,62 @@
+# Relatório de Implementação de Serviços AWS
+
+**Data:** 17/12/2025  
+**Empresa:** Abstergo Industries  
+**Responsável:** Pablo Sena  
+
+---
+
+## Introdução
+Este relatório apresenta o processo de implementação de ferramentas na empresa **Abstergo Industries**, realizado por **João Silva**.  
+O objetivo do projeto foi elencar **3 serviços AWS** com a finalidade de reduzir custos imediatos, aumentar a eficiência operacional e garantir maior escalabilidade para os sistemas internos.  
+
+---
+
+## Descrição do Projeto
+O projeto foi dividido em **3 etapas principais**, cada uma com objetivos específicos e serviços distintos da AWS:
+
+### Etapa 1 – Banco de Dados Escalável
+- **Serviço:** Amazon RDS (MySQL/PostgreSQL)  
+- **Foco:** Gerenciamento centralizado e seguro dos dados de clientes, produtos e pedidos.  
+- **Caso de uso:** Substituição de servidores locais por um banco de dados gerenciado, com backups automáticos, alta disponibilidade e redução de custos de manutenção.  
+
+---
+
+### Etapa 2 – Hospedagem da Aplicação
+- **Serviço:** AWS Elastic Beanstalk  
+- **Foco:** Deploy da aplicação web da farmácia.  
+- **Caso de uso:** Automatização do provisionamento de infraestrutura, escalabilidade automática e monitoramento integrado, permitindo que a equipe foque no desenvolvimento sem se preocupar com a gestão de servidores.  
+
+---
+
+### Etapa 3 – Armazenamento e Distribuição de Arquivos
+- **Serviço:** Amazon S3 + CloudFront  
+- **Foco:** Armazenamento de imagens de produtos e distribuição de conteúdo estático.  
+- **Caso de uso:** Redução de custos de hospedagem e melhoria da performance com CDN global, garantindo acesso rápido e seguro aos arquivos.  
+
+---
+
+## Conclusão
+A implementação dos serviços AWS trouxe benefícios imediatos:  
+- **Redução de custos** com infraestrutura física.  
+-  **Escalabilidade automática** para lidar com picos de acesso.  
+- **Segurança aprimorada** com backups e controle de acesso.  
+- **Performance global** com distribuição de conteúdo via CDN.  
+
+Recomenda-se a continuidade da utilização das ferramentas implementadas e a exploração de novos serviços como:  
+- **AWS Lambda** (execução de código serverless).  
+- **Amazon CloudWatch** (monitoramento avançado).  
+- **AWS IAM** (gestão de permissões e segurança).  
+
+---
+
+##  Anexos
+- Diagramas de arquitetura (docs/arquitetura.png)  
+- Scripts de banco de dados (db/)  
+- Link para o design no Figma (figma/)  
+- Documentação detalhada (docs/)  
+
+---
+
+**Assinatura do Responsável pelo Projeto:**  
+Pablo Sena
